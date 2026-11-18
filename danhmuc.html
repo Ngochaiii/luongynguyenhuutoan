@@ -528,28 +528,15 @@
         'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
     })(window, document, 'script', 'dataLayer', 'GTM-MLB6547');</script>
   <!-- End Google Tag Manager -->
-  <script>
-    (function () {
-      // 1. Xóa tất cả thẻ robots có noindex
-      var allRobotsNoindex = document.querySelectorAll('meta[name="robots"][content*="noindex"]');
-      for (var i = 0; i < allRobotsNoindex.length; i++) {
-        allRobotsNoindex[i].remove();
-      }
-
-      var allGooglebotNoindex = document.querySelectorAll('meta[name="googlebot"][content*="noindex"]');
-      for (var j = 0; j < allGooglebotNoindex.length; j++) {
-        allGooglebotNoindex[j].remove();
-      }
-
-      // 2. Thêm canonical URL (chỉ 1 lần)
-      if (!document.querySelector('link[rel="canonical"]')) {
-        var canonicalLink = document.createElement('link');
-        canonicalLink.rel = 'canonical';
-        canonicalLink.href = window.location.href;
-        document.head.appendChild(canonicalLink);
-      }
-    })();
-  </script>
+  <style>
+    .all-articles{margin:2rem 0 0;padding:1.25rem 1.4rem;border:1px solid #d8e2dc;border-radius:12px;background:#f7faf8}
+    .all-articles-list{list-style:none;margin:.9rem 0 0;padding:0;columns:2;column-gap:2rem}
+    .all-articles-list li{break-inside:avoid;margin:0 0 .4rem;padding-left:.9rem;position:relative;font-size:.95rem;line-height:1.45}
+    .all-articles-list li::before{content:"";position:absolute;left:0;top:.55em;width:5px;height:5px;border-radius:50%;background:#2f7d57}
+    .all-articles-list a{color:#24342b;text-decoration:none}
+    .all-articles-list a:hover{color:#2f7d57;text-decoration:underline}
+    @media (max-width:767px){.all-articles-list{columns:1}}
+  </style>
 </head>
 
 <body>
@@ -917,6 +904,105 @@
         </a>
 
       </div>
+    </section>
+
+    <section class="all-articles">
+      <div class="section-head">
+        <span class="dot"></span>
+        <h2>Tất cả bài viết</h2>
+        <span class="count">89 bài</span>
+      </div>
+      <ul class="all-articles-list">
+          <li><a href="chuakhoihanbenhroiloantiendinh.html">4 Nguyên tắc điều trị - Rối Loạn Tiền Đình</a></li>
+          <li><a href="vien-giai-doc-ruou-bia-an-chanh-kien-khang.html">AN CHÁNH KIỆN KHANG – Giải độc rượu</a></li>
+          <li><a href="hau-covid-19-chua-lanh-nho-dong-y.html">BÀI THUỐC ĐÔNG Y &quot;CHỮA LÀNH&quot; HẬU COVID 19</a></li>
+          <li><a href="bai-thuoc-gia-truyen-tri-tan-goc-chuot-rut.html">Bài thuốc gia truyền trị tập trung vào nguyên nhân và triệu chứng chứng chuột rút thường xuyên (vọp bẻ)</a></li>
+          <li><a href="bai-thuoc-giam-phan-ung-phu-sau-tiem-ngua-vac-xin-covid19.html">BÀI THUỐC GIẢM TÁC DỤNG PHỤ SAU TIÊM VẮC XIN NGỪA COVID-19</a></li>
+          <li><a href="benhdakhoi.html">BỆNH ĐÃ HỖ TRỢ ĐIỀU TRỊ</a></li>
+          <li><a href="than-ky-bai-thuoc-chua-viem-gan-xo-gan.html">Bí phương Viêm gan B – Sau 300 năm lần đầu công khai</a></li>
+          <li><a href="bi-phuong-chua-viem-gan-b-gia-truyen-300-nam.html">Bí phương Viêm gan B – Sau 300 năm lần đầu công khai</a></li>
+          <li><a href="cham-dut-noi-lo-mat-con-vi-ho-eo-tu-cung.html">Chấm dứt nỗi lo mất con vì hở eo tử cung</a></li>
+          <li><a href="roiloantiendinh.html">Chế độ ăn uống cho bệnh rối loạn tiền đình</a></li>
+          <li><a href="top-ba-dieu-phu-nu-sau-sinh-can-luu-y.html">CHUYÊN ĐIỀU TRỊ CÁC CHỨNG HẬU SẢN- HỒI PHỤC SAU SINH</a></li>
+          <li><a href="phuong-phap-dieu-tri-nao-ung-thuy-bang-dong-y.html">Cơ hội cho bệnh nhân não úng thủy</a></li>
+          <li><a href="cotucungngan.html">CỔ TỬ CUNG NGẮN – NGUY CƠ SẢY THAI, SINH NON</a></li>
+          <li><a href="cotucungrong.html">CỔ TỬ CUNG RỘNG – NGUY CƠ SẢY THAI, SINH NON</a></li>
+          <li><a href="mat-ngu-man-tinh-da-co-giai-phap.html">Đáng chú ý bài thuốc gia truyền chữa mất ngủ lâu ngày</a></li>
+          <li><a href="dau-hieu-nhan-biet-tac-voi-trung.html">Dấu hiệu nhận biết tắc vòi trứng?</a></li>
+          <li><a href="roiloankinhnguyet-dieukinhmydunghoan.html">ĐIỀU KINH MỸ DUNG HOÀN</a></li>
+          <li><a href="dong-y-chua-benh-u-nao.html">ĐÔNG Y CHỮA BỆNH U NÃO</a></li>
+          <li><a href="dong-y-chua-benh-gout.html">Đông y điều trị bệnh gout</a></li>
+          <li><a href="dong-y-dieu-tri-hieu-qua-thoai-hoa-xuong-khop.html">ĐÔNG Y ĐIỀU TRỊ HIỆU QUẢ THOÁI HÓA XƯƠNG KHỚP</a></li>
+          <li><a href="dong-y-chua-mat-ngu.html">ĐÔNG Y ĐIỀU TRỊ MẤT NGỦ</a></li>
+          <li><a href="dong-y-chua-viem-dai-trang.html">Đông y điều trị viêm đại tràng</a></li>
+          <li><a href="phong-kham-dong-y-nguyen-huu-toan-hinh-thanh-va-phat-trien.html">ĐÔNG Y GIA TRUYỀN NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="dong-kinh-chua-hieu-qua-bang-dong-y.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="dieu-tri-suy-buong-trung-som-tang-chi-so-AMH-som-co-be.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="giai-toa-noi-lo-viem-bang-quang-man.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="niemmactucungmongdacogiaiphap.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="roi-loan-than-kinh-thuc-vat-khong-con-la-noi-so-hai.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="tran-dich-khop-goi.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="tac-voi-trung-bai-thuoc-dong-y-chua-tac-voi-trung.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="hoat-dong-phong-kham.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="co-hoi-co-con-khi-tinh-trung-yeu.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="tac-voi-trung-thong-ngay-co-bau-tu-nhien.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="cai-thien-chat-luong-tinh-trung-dong-y-gia-truyen.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="chua-khoi-u-nao-khong-can-phau-thuat.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="viem-phe-quan-man-nang-den-dau-cung-het.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="cung-ban-vuot-qua-benh-di-ung-me-day.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="doc-dao-bai-thuoc-chua-dinh-buong-tu-cung.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="suy-buong-trung-co-con-co-hoi-lam-me-nua-hay-khong.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="dieu-tri-dinh-buong-tu-cung-bang-dong-y.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="phuong-phap-tri-ho-eo-tu-cung-hieu-qua.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="viem-hang-vi-da-day-nang-den-dau-cung-khoi.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="chua-het-da-nang-buong-trung-thuoc-gia-truyen-15-doi.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="ho-eo-tu-cung-dieu-tri-dong-y-hieu-qua.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="chinh-sach-bao-hanh.html">ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="chuakhoidaugotchan-giatruyennhieudoi.html">GAI GÓT CHÂN - CÓ THỂ CÂN NHẮC HƯỚNG ĐIỀU TRỊ BẢO TỒN SAU KHI ĐƯỢC BÁC SĨ ĐÁNH GIÁ</a></li>
+          <li><a href="say-thai-nhieu-lan-phuong-phap-dieu-tri-an-toan-hieu-qua.html">GẶP VỊ &quot;CỨU TINH&quot; CỦA NHỮNG THAI PHỤ THƯỜNG XUYÊN BỊ ĐỘNG THAI, SẢY THAI, LƯU THAI</a></li>
+          <li><a href="viem-tuy-man-dieu-tri-hieu-qua-bang-thuoc-dong-y.html">GIA TRUYỀN BÀI THUỐC CHỮA VIÊM TỤY MÃN</a></li>
+          <li><a href="suy-tim-phuong-phap-dieu-tri-dong-y.html">GIẢI PHÁP AN TOÀN – HIỆU QUẢ CHO BỆNH NHÂN SUY TIM</a></li>
+          <li><a href="giai-phap-dieu-tri-hieu-qua-basedow-%20khong-lo-bien-chung.html">Giải pháp điều trị hiệu quả bệnh Basedow – Không để lại biến chứng</a></li>
+          <li><a href="giam-ngay-chi-so-mau-nhiem-mo.html">Giảm ngay chỉ số mỡ máu cao chỉ sau 1 liệu trình</a></li>
+          <li><a href="viem-tuyen-vu-tac-tia-sua-khoi-ngay-sau-khi-uong.html">HẾT VIÊM TUYẾN VÚ - THÔNG TẮC TIA SỮA NGAY SAU KHI UỐNG THUỐC</a></li>
+          <li><a href="gian-phe-quan-chua-nhu-nao-thi-khoi-han.html">Hiệu quả tuyệt vời của bài thuốc chữa GIÃN PHẾ QUẢN</a></li>
+          <li><a href="viem-tac-dong-mach-chi.html">HÓA GIẢI MỌI NỖI LO VÌ CĂN BỆNH</a></li>
+          <li><a href="Niem-mac-tu-cung-day-thuoc-gia-truyen-dac-tri.html">Khắc phục tình trạng niêm mạc tử cung dày</a></li>
+          <li><a href="khau-eo-tu-cung.html">Khâu eo tử cung – Không phải là an toàn</a></li>
+          <li><a href="caithienngaytinhtrangxuatinhsom.html">Không còn xuất tinh sớm chỉ sau 1 liệu trình</a></li>
+          <li><a href="lac-noi-mac-tu-cung-dieu-tri-dong-y-hieu-qua-tang-ty-le-mang-thai.html">Lạc nội mạc tử cung - Điều trị bằng phương pháp đông y, tăng tỷ lệ mang thai</a></li>
+          <li><a href="thong-bao-lich-nghi-le-quoc-khanh-2-9-2026.html">LỊCH NGHỈ LỄ QUỐC KHÁNH 2/9/2026</a></li>
+          <li><a href="lietduongkhongconlanoilo.html">Liệt dương (Dương nuy)-Nguyên nhân vô sinh ở nam giới</a></li>
+          <li><a href="than-y-dat-cang-mang-lai-hanh-phuc-cho-nhieu-gia-dinh-hiem-muon.html">Lương y đất cảng mang lại hạnh phúc cho nhiều gia đình hiếm muộn</a></li>
+          <li><a href="dieutriunao.html">Lương y Nguyễn Hữu Toàn - Gia truyền trị u não</a></li>
+          <li><a href="dong-y-chua-benh-da-day.html">Lương y Nguyễn Hữu Toàn và bài thuốc đáng chú ý chữa bệnh dạ dày</a></li>
+          <li><a href="dong-y-chua-roi-loan-tien-dinh.html">Lương y Nguyễn Hữu Toàn – khắc tinh của bệnh rối loạn tiền đình</a></li>
+          <li><a href="hieu-qua-bat-ngo-khi-ket-hop-dong-y-va-tay-y-trong-dieu-tri-ung-thu.html">MANG LẠI HY VỌNG CHO BỆNH NHÂN UNG THƯ</a></li>
+          <li><a href="nhau-thai-bam-thap-phuong-phap-chua-hieu-qua.html">NHAU THAI BÁM THẤP - BÀI THUỐC GIA TRUYỀN ĐIỀU TRỊ NHAU BÁM THẤP</a></li>
+          <li><a href="u-xo-tien-liet-tuyen-o-nguoi-cao-tuoi-he-luy-phuong-phap-dieu-tri.html">PHÌ ĐẠI - U XƠ TUYẾN TIỀN LIỆT Ở NGƯỜI GIÀ KHÓ KHĂN VÀ GIẢI PHÁP</a></li>
+          <li><a href="chua-u-xo-tuyen-tien-liet-khong-can-phau-thuat.html">PHÌ ĐẠI - U XƠ TUYẾN TIỀN LIỆT Ở NGƯỜI GIÀ KHÓ KHĂN VÀ GIẢI PHÁP</a></li>
+          <li><a href="lienhe.html">PHÒNG KHÁM ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="chiduonghanoi.html">PHÒNG KHÁM ĐÔNG Y NGUYỄN HỮU TOÀN</a></li>
+          <li><a href="chua-tan-goc-viem-dai-trang-co-that.html">Phương pháp chữa tập trung vào nguyên nhân và triệu chứng bệnh viêm đại tràng co thắt</a></li>
+          <li><a href="phuong-phap-dieu-tri-tac-voi-trung-3-khong.html">Phương pháp điều trị tắc vòi trứng 3 không</a></li>
+          <li><a href="baithuocgiatruyen15doichuavosinh.html">Phương thuốc theo kinh nghiệm y học cổ truyền chữa Vô sinh nam - Vô sinh nữ</a></li>
+          <li><a href="se-khit-phan-phu-ko-can-phau-thuat.html">SE KHÍT CÔ BÉ TẠI NHÀ AN TOÀN VÀ HIỆU QUẢ</a></li>
+          <li><a href="tac-voi-trung-nen-va-khong-nen-an-gi.html">Tắc vòi trứng nên và không nên ăn gì? Tỏi tốt cho bệnh nhân tắc vòi trứng</a></li>
+          <li><a href="mun-boc-mun-trung-ca-deu-bi-danh-bay.html">TẠI SAO MỤN BỌC KHÓ CHỮA VÀ GIẢI PHÁP?</a></li>
+          <li><a href="danh-bay-mun-boc-mun-trung-ca.html">Tại sao Mụn Bọc khó chữa và Giải Pháp?</a></li>
+          <li><a href="10-dieu-can-luu-y-o-tre-3-thang-tuoi.html">Tất tần tật A đến Z - 10 điều cần lưu ý ở trẻ 3 tháng tuổi.</a></li>
+          <li><a href="thong-tac-voi-trung.html">Thông tắc vòi trứng</a></li>
+          <li><a href="thong-tac-voi-trung-bang-phuong-phap-cham-cuu.html">Thông tắc vòi trứng bằng phương pháp châm cứu</a></li>
+          <li><a href="chia-se-cam-nhan-cua-benh-nhan-khoi-viem-gan-xo-gan.html">Thông tin hỗ trợ điều trị viêm gan - xơ gan như thế nào?</a></li>
+          <li><a href="ky-dieu-bai-thuoc-chua-ho-eo-tu-cung.html">Thông tin về bài thuốc chữa hở eo tử cung?</a></li>
+          <li><a href="thuoc-dong-y-co-the-thong-duoc-voi-trung-khong.html">Thuốc đông y có thể thông được vòi trứng không?</a></li>
+          <li><a href="se-khit-phan-phu2.html">Top 2 Cách Se Khít Cô Bé Tại Nhà Hiệu Quả - An Toàn</a></li>
+          <li><a href="viem-hang-vi.html">TRÀO NGƯỢC DẠ DÀY, VIÊM HANG VỊ DẠ DÀY NẶNG ĐẾN ĐÂU CŨNG KHỎI</a></li>
+          <li><a href="phi-dai-tien-liet-tuyen-het-benh-nho-dong-y.html">U XƠ – PHÌ ĐẠI TUYẾN TIỀN LIỆT Ở ĐỘ TUỔI 40 - 65</a></li>
+          <li><a href="phi-dai-tien-liet-tuyen-khong-can-phau-thuat.html">U XƠ – PHÌ ĐẠI TUYẾN TIỀN LIỆT Ở ĐỘ TUỔI 40 - 65</a></li>
+          <li><a href="viem-hong-man-tinh-da-co-giai-phap.html">VIÊM HỌNG MÃN TÍNH - VIÊM HỌNG HẠT MÃN TÍNH</a></li>
+          <li><a href="vosinhdotucunglanhtucungnong.html">Vô sinh do tử cung lạnh (hàn) - tử cung nhiệt (nóng)</a></li>
+      </ul>
     </section>
 
     <p class="empty" id="empty">Không tìm thấy bài viết phù hợp. Vui lòng thử từ khoá khác.</p>
