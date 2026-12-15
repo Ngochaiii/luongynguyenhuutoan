@@ -593,3 +593,53 @@ body.herbal-site {
     box-shadow: none;
   }
 }
+
+/* Tra cứu và điều hướng thư viện dược liệu */
+.herb-letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+}
+.herb-letters a,
+.herb-toc a,
+.herb-toc summary,
+.herb-group a {
+  display: block;
+  min-height: 44px;
+  padding: .6rem 0;
+  overflow-wrap: anywhere;
+}
+.herb-letters a {
+  min-width: 44px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #bacfc1;
+  border-radius: .5rem;
+}
+.herb-group,
+.herbal-article h2 {
+  scroll-margin-top: 7rem;
+}
+.herb-group {
+  padding-top: 1rem;
+  border-top: 1px solid #d8e2dc;
+  margin-top: 1rem;
+}
+.herb-group .own-herbs-list li::before {
+  top: 1.2em;
+}
+.herb-toc {
+  margin-bottom: 1.5rem;
+  padding: .4rem 1rem;
+  border-radius: .75rem;
+  background: var(--leaf-100);
+}
+.herb-toc summary {
+  display: list-item;
+  font-weight: 700;
+  cursor: pointer;
+}
+.herbal-article,
+.herbal-hero h1 {
+  overflow-wrap: anywhere;
+}
